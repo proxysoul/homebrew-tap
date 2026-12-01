@@ -1,32 +1,32 @@
 class Empryo < Formula
   desc "Multi-agent coding assistant with codebase-aware AI"
   homepage "https://empryo.com/"
-  version "3.15.1-beta"
+  version "3.15.2-beta"
   license "BUSL-1.1"
 
   on_macos do
     on_arm do
       url "https://dl.empryo.com/v#{version}/empryo-#{version}-darwin-arm64.tar.gz"
-      sha256 "4b90f9a7873209004590122ba63c5a2b2819efc7d5d89fd623db02c94e5df9e6"
+      sha256 "e9638a22cf991a9a6caaed62409aa23fdb2dadfdac4ddc02416e27560dd1e39d"
     end
     on_intel do
       url "https://dl.empryo.com/v#{version}/empryo-#{version}-darwin-x64.tar.gz"
-      sha256 "f798b8fc2397ab3c2edb83b1eea59452e48fa5742a9cffdb8d7433759bc7d9ca"
+      sha256 "e93b59e44c4c6e46f181632d29cf3e42ce4d9685b49b939f9b2e5debdb780bdb"
     end
   end
 
   on_linux do
     on_arm do
       url "https://dl.empryo.com/v#{version}/empryo-#{version}-linux-arm64.tar.gz"
-      sha256 "488ce1877834e31f0aeabaadb0819420719c21ab02e18c5425c2b90b5fb08779"
+      sha256 "6eb290d0ca3925888da75745c04d0f3105974095f0350535eacc8057278f005a"
     end
     on_intel do
       if Hardware::CPU.avx2?
         url "https://dl.empryo.com/v#{version}/empryo-#{version}-linux-x64.tar.gz"
-        sha256 "e1a3705608c700c94213d5c52469695e5b37339907cabe925b4c8624e073b200"
+        sha256 "8abedc799e535b5bfeb540e2d49696b589a5db1fceeec7a0e6c35a32ac3b4884"
       else
         url "https://dl.empryo.com/v#{version}/empryo-#{version}-linux-x64-baseline.tar.gz"
-        sha256 "44b9303386975ecc58a0c2860f103d1c154a089ede98bff1fd021366073b548c"
+        sha256 "04706c26e6e59409cee7fd58c2ee874d02fef24548d54e54f4186e094e794a9f"
       end
     end
   end
