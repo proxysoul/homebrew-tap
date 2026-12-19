@@ -1,32 +1,32 @@
 class Empryo < Formula
   desc "AI coding harness that edits symbols, not strings"
   homepage "https://empryo.com/"
-  version "4.1.2"
+  version "4.1.3"
   license :cannot_represent
 
   on_macos do
     on_arm do
       url "https://dl.empryo.com/v#{version}/empryo-#{version}-darwin-arm64.tar.gz"
-      sha256 "a25a0b16b809404d6e89e7d45e31fe797ae8390504a8ed2f3786e5b71827db7b"
+      sha256 "a40a203ed280b768533983a3845894092f5303c04391e851ae8834a26653497b"
     end
     on_intel do
       url "https://dl.empryo.com/v#{version}/empryo-#{version}-darwin-x64.tar.gz"
-      sha256 "107dc66cecd28d6749db3c5106720ea6e138f0e850d3e2517f1b981b9efbf6f9"
+      sha256 "a8f5f18c314c44006a188dd4dcbb0462453720219dc9dfc70a830542f7ba7765"
     end
   end
 
   on_linux do
     on_arm do
       url "https://dl.empryo.com/v#{version}/empryo-#{version}-linux-arm64.tar.gz"
-      sha256 "0f1f83df865e3b353431f232af26a819c70cba1779712aa4bd6965494de1f6e1"
+      sha256 "936f1c4828be6fbab19cbcfe2ffb5183d57942cc4f73835fa7312608f9c36f79"
     end
     on_intel do
       if Hardware::CPU.avx2?
         url "https://dl.empryo.com/v#{version}/empryo-#{version}-linux-x64.tar.gz"
-        sha256 "7e8ed44026636648400d1980c943bb0ea28ea1d82d8c5308d46e952e04e7acd6"
+        sha256 "51480c72e6c87dccd902c4d336141cc9ea1c9a47c1dd2d2589b57f856c04213f"
       else
         url "https://dl.empryo.com/v#{version}/empryo-#{version}-linux-x64-baseline.tar.gz"
-        sha256 "029b79529adbf196f51e47afca42e873d8b39467bb0ef0334e0b0ae52e3bf4a0"
+        sha256 "d1ab9e6274bef90490e4c1a554f7a0fd3d3893d229ffd8250c916f672795b2c7"
       end
     end
   end
