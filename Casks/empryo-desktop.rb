@@ -1,9 +1,9 @@
 cask "empryo-desktop" do
   arch arm: "arm64", intel: "x64"
 
-  version "4.2.1"
-  sha256 arm:   "9744784115a60796c9cf46459efa86216ea7ed15f4f2b6b6567c2a8ee342c20c",
-         intel: "72d36a2e3e15698e48fe2dea295eae06097312c110cbf2168993703021f5adb3"
+  version "4.2.2"
+  sha256 arm:   "1ba41522aa4d3c233ae56c4634b7421c4401e6a34165956a6ca8ce20e1847e26",
+         intel: "b315003e977167445a6d181d7093491f1a1c89a0f3febc772c072a53c024d3dd"
 
   url "https://dl.empryo.com/v#{version}/Empryo-#{version}-mac-#{arch}.dmg"
   name "Empryo"
